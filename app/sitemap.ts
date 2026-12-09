@@ -22,6 +22,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/compare/done-for-you-vs-diy-course-platform",
     "/compare/kajabi-vs-skool-vs-gohighlevel",
     "/best-course-creation-agencies",
+    "/guides",
+    "/guides/course-launch-agency-profit-split",
+    "/guides/first-high-ticket-course-price",
+    "/guides/course-launch-help-busy-founder",
+    "/guides/fix-course-student-drop-off",
+    "/guides/therapist-ce-course",
+    "/guides/course-vs-cohort-vs-membership",
   ];
   const lastModified = new Date();
   return routes.map((r) => ({

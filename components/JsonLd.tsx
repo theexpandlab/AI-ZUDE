@@ -82,7 +82,13 @@ export const SITE_GRAPH: Record<string, unknown> = {
       worksFor: { "@id": ORG_ID },
       url: `${FACTS.buildSite}/about`,
       image: `${FACTS.buildSite}/hannah-andersen.jpg`,
-      sameAs: ["https://www.linkedin.com/in/hannah-andersen-00b81681/"],
+      sameAs: [
+        "https://www.linkedin.com/in/hannah-andersen-00b81681/",
+        "https://www.instagram.com/expandwithhannah",
+        "https://www.tiktok.com/@expandwithhannah",
+        "https://www.youtube.com/@theexpandlab",
+        `${FACTS.mainSite}/about`,
+      ],
     },
     {
       "@type": "WebSite",

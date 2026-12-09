@@ -40,6 +40,7 @@ export const ROUTES = {
   comparePlatforms: "/compare/kajabi-vs-skool-vs-gohighlevel",
   about: "/about",
   bestAgencies: "/best-course-creation-agencies",
+  guides: "/guides",
 };
 
 /* ── Reused style fragments ─────────────────────────────────────────────── */
@@ -573,6 +574,10 @@ export function SiteFooter() {
           <span aria-hidden="true">·</span>
           <a href={FACTS.mainSite} style={{ color: "#8EA6FF" }}>
             {FACTS.mainSiteLabel}
+          </a>
+          <span aria-hidden="true">·</span>
+          <a href={ROUTES.guides} style={{ color: "#8EA6FF" }}>
+            Guides
           </a>
           <span aria-hidden="true">·</span>
           <span>© {new Date().getFullYear()} Expand Lab</span>
