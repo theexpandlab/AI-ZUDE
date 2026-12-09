@@ -5,7 +5,7 @@ import { useEffect } from "react";
 import { FACTS } from "@/content/facts";
 
 /**
- * Shared chrome + design tokens for the Expand Lab "100-Day Build" site.
+ * Shared chrome + design tokens for the Expand Lab "90-Day Build" site.
  *
  * The site is a 4-page set — the one-pager (/build) plus three deep pages
  * (/method, /whats-included, /results) — that share the same "blueprints among
@@ -498,7 +498,7 @@ export function SiteFooter() {
         >
           <span>$1.5M+ generated for clients</span>
           <span>80+ experts built for</span>
-          <span>100-day delivery</span>
+          <span>90-day delivery</span>
           <span>Kajabi, Skool &amp; GoHighLevel</span>
         </div>
         <div

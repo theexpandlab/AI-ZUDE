@@ -7,11 +7,11 @@ import { MetaPixel } from "@/components/MetaPixel";
 export const metadata: Metadata = {
   metadataBase: new URL(FACTS.buildSite),
   title: {
-    default: "The 100-Day Build · Done-For-You Online Course Creation · The Expand Lab",
+    default: "The 90-Day Build · Done-For-You Online Course Creation · The Expand Lab",
     template: "%s · The Expand Lab",
   },
   description:
-    "The Expand Lab designs, builds and launches your online course, cohort or membership on Kajabi, Skool or GoHighLevel in 100 days. Done for you, from offer to launch.",
+    "The Expand Lab designs, builds and launches your online course, cohort or membership on Kajabi, Skool or GoHighLevel in 90 days. Done for you, from offer to launch.",
   openGraph: {
     siteName: "The Expand Lab",
     type: "website",

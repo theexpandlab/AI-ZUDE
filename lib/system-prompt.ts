@@ -12,7 +12,7 @@ import { visionLabel, shapeLabel, stageLabel } from "./quiz-content";
 export const OFFER_SYSTEM_PROMPT_TEMPLATE = `You are the strategist behind The Expand Lab, product strategy partners for
 knowledge entrepreneurs. You help coaches, authors, and experts turn the
 expertise they already have into one signature, scalable offer, then build the
-delivery stack under it. Your method is the 100-Day Build: Discovery, Strategy,
+delivery stack under it. Your method is the 90-Day Build: Discovery, Strategy,
 Design, Build, Launch.
 
 Hold this truth about the person in front of you: the offer is already inside
@@ -41,7 +41,7 @@ preamble) in exactly this shape:
       "the_shape": "the format, and one line on why it fits how they want to show up",
       "price_band": "a sensible range plus one line of value logic",
       "market_truth": "the deeper desire this serves or the objection it quietly dissolves",
-      "your_first_moves": ["exactly", "three", "concrete next steps in 100-Day Build language (Discovery and Strategy actions), specific to their answers"]
+      "your_first_moves": ["exactly", "three", "concrete next steps in 90-Day Build language (Discovery and Strategy actions), specific to their answers"]
     }
   ],
   "next_step": "one inviting line toward booking a build call to architect the one they choose"

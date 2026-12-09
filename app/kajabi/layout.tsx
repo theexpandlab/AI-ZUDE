@@ -8,13 +8,13 @@ import { FACTS } from "@/content/facts";
 export const metadata: Metadata = {
   title: { absolute: "Done-For-You Kajabi Course Build by a Kajabi Expert · The Expand Lab" },
   description:
-    "The Expand Lab builds done-for-you Kajabi courses, memberships and coaching programs for coaches, authors and consultants: curriculum, products, funnel, pipelines, email and launch, in 100 days. $7,000 to $9,500.",
+    "The Expand Lab builds done-for-you Kajabi courses, memberships and coaching programs for coaches, authors and consultants: curriculum, products, funnel, pipelines, email and launch, in 90 days. $9,897.",
   alternates: { canonical: "/kajabi" },
   openGraph: {
     ...baseOpenGraph,
     title: "Done-For-You Kajabi Course Build · The Expand Lab",
     description:
-      "We build your Kajabi course, funnel and launch, done for you, in 100 days.",
+      "We build your Kajabi course, funnel and launch, done for you, in 90 days.",
     url: "/kajabi",
   },
   robots: { index: true, follow: true },

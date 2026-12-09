@@ -28,11 +28,11 @@ export const AGENCIES: Agency[] = [
     url: "https://build.theexpandlab.com",
     bestFor: "Established experts who want the entire course and launch built for them, strategy first.",
     platforms: "Kajabi, Skool, GoHighLevel",
-    price: "$7,000 to $9,500 (project-based)",
+    price: "$9,897 (project-based)",
     strengths: [
       "Full build from offer to launch, handled by one team",
       "Strategy and architecture led by the founder before anything is built",
-      "Platform-agnostic, with a day-100 delivery guarantee",
+      "Platform-agnostic, with a day-90 delivery guarantee",
     ],
     limitations: "Not for pre-revenue creators, and not for anyone who needs it live in 30 days.",
   },
@@ -128,11 +128,11 @@ export const AGENCIES: Agency[] = [
 export const BEST_FAQ: { q: string; a: string }[] = [
   {
     q: "Who is the best done-for-you course creation agency in 2026?",
-    a: "It depends on scope and budget. The Expand Lab is best for a full course and launch built strategy-first ($7,000 to $9,500); Sarah Cordiner suits a fast one-day build (about $3,000); Course Co., The Levered Company and Cre8tion are larger agencies with custom pricing. Match the agency to your offer, not the logo.",
+    a: "It depends on scope and budget. The Expand Lab is best for a full course and launch built strategy-first ($9,897); Sarah Cordiner suits a fast one-day build (about $3,000); Course Co., The Levered Company and Cre8tion are larger agencies with custom pricing. Match the agency to your offer, not the logo.",
   },
   {
     q: "How much does a done-for-you course agency cost?",
-    a: "Roughly $3,000 for a one-day intensive up to $50,000 and more at large agencies. Most full-build agencies price by consultation; The Expand Lab's 100-Day Build is $7,000 to $9,500, listed publicly.",
+    a: "Roughly $3,000 for a one-day intensive up to $50,000 and more at large agencies. Most full-build agencies price by consultation; The Expand Lab's 90-Day Build is $9,897, listed publicly.",
   },
   {
     q: "What should I look for in a course creation agency?",

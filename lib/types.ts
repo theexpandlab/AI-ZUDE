@@ -28,7 +28,7 @@ export interface LeadContact {
 /**
  * A single generated offer — enriched, Buyer's-Brief-grounded structure.
  * Mirrors the person's own answers back so the offer feels seen, then points
- * them to a concrete first move in 100-Day Build language.
+ * them to a concrete first move in 90-Day Build language.
  */
 export interface Offer {
   label: string; // "OFFER 01" — kept for display ordering
@@ -38,7 +38,7 @@ export interface Offer {
   theShape: string; // the format + why it fits how they want to show up
   priceBand: string; // a range + one line of value logic
   marketTruth: string; // the desire it serves / objection it dissolves
-  yourFirstMoves: string[]; // exactly 3 concrete next steps (100-Day Build)
+  yourFirstMoves: string[]; // exactly 3 concrete next steps (90-Day Build)
 }
 
 /** The full AI (or fallback) result. */

@@ -2,7 +2,7 @@
 export const GHL_FAQ: { q: string; a: string }[] = [
   {
     q: "How much does it cost to build a course in GoHighLevel?",
-    a: "The 100-Day Build is $7,000 to $9,500, project-based, whether you build in GoHighLevel, Kajabi or Skool. That covers strategy, curriculum, the memberships and courses, funnels, automations and launch. This is separate from your GoHighLevel subscription. Payment plans are available for qualified clients.",
+    a: "The 90-Day Build is $9,897, project-based, whether you build in GoHighLevel, Kajabi or Skool. That covers strategy, curriculum, the memberships and courses, funnels, automations and launch. This is separate from your GoHighLevel subscription. A payment plan is available.",
   },
   {
     q: "Does GoHighLevel host video?",
@@ -30,7 +30,7 @@ export const GHL_FAQ: { q: string; a: string }[] = [
   },
   {
     q: "How long does a GoHighLevel build take?",
-    a: "About 100 days from kickoff to live, the same as any 100-Day Build. The platform setup is fast; the time goes into strategy, curriculum, the automation backbone and the launch.",
+    a: "About 90 days from kickoff to live, the same as any 90-Day Build. The platform setup is fast; the time goes into strategy, curriculum, the automation backbone and the launch.",
   },
   {
     q: "Do I need my own GoHighLevel account?",

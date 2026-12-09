@@ -2,11 +2,11 @@
 export const KAJABI_FAQ: { q: string; a: string }[] = [
   {
     q: "How much does it cost to hire a Kajabi expert?",
-    a: "The 100-Day Build is $7,000 to $9,500, project-based, whether you build on Kajabi, Skool or GoHighLevel. That covers the full Kajabi build: strategy, curriculum, products, funnel, automations and launch. Payment plans are available for qualified clients, and the detail is on the pricing page.",
+    a: "The 90-Day Build is $9,897, project-based, whether you build on Kajabi, Skool or GoHighLevel. That covers the full Kajabi build: strategy, curriculum, products, funnel, automations and launch. A payment plan is available, and the detail is on the pricing page.",
   },
   {
     q: "How long does a Kajabi course build take?",
-    a: "About 100 days from kickoff to live, the same as any 100-Day Build. Kajabi setup itself is fast; the time goes into strategy, curriculum and the launch, which is what makes the product actually sell.",
+    a: "About 90 days from kickoff to live, the same as any 90-Day Build. Kajabi setup itself is fast; the time goes into strategy, curriculum and the launch, which is what makes the product actually sell.",
   },
   {
     q: "What's included in a done-for-you Kajabi build?",

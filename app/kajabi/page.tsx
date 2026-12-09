@@ -98,7 +98,7 @@ export default function KajabiPage() {
           </h1>
           <p style={{ ...bodyText("64ch"), fontSize: "clamp(18px,2vw,23px)", color: "#AEB8D6", margin: "30px 0 0" }}>
             The Expand Lab is a done-for-you online course creation agency in {FACTS.city}, and Kajabi is
-            one of our three core platforms. Through the 100-Day Build we design, build and launch
+            one of our three core platforms. Through the 90-Day Build we design, build and launch
             complete Kajabi courses, memberships and coaching programs for coaches, authors and
             consultants: curriculum, Kajabi products and offers, sales page, checkout, email sequences,
             pipelines and the launch itself. {FACTS.price}, project-based.
@@ -210,10 +210,10 @@ export default function KajabiPage() {
         </div>
       </section>
 
-      {/* OUR 100-DAY BUILD ON KAJABI */}
+      {/* OUR 90-DAY BUILD ON KAJABI */}
       <section style={{ padding: "clamp(56px,7vw,100px) 24px" }}>
         <div style={wrap}>
-          <Heading>Our 100-Day Build on Kajabi</Heading>
+          <Heading>Our 90-Day Build on Kajabi</Heading>
           <div style={{ display: "flex", flexDirection: "column", gap: 2 }}>
             {PHASES.map((p) => (
               <div

@@ -6,7 +6,7 @@ import { baseOpenGraph } from "@/content/og";
 
 // The Offer Blueprint tool owns "/" on its own host (the sales page only takes
 // over "/" on the sales host via a host-scoped rewrite). Keep its own title and
-// description here so the root layout's 100-Day Build defaults don't clobber the
+// description here so the root layout's 90-Day Build defaults don't clobber the
 // tool's identity. No canonical is set: the tool's host differs from
 // metadataBase, so a canonical here would point at the wrong host.
 export const metadata: Metadata = {

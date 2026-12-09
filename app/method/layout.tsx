@@ -5,13 +5,13 @@ import { METHOD_FAQ } from "@/content/method-faq";
 import { baseOpenGraph } from "@/content/og";
 
 export const metadata: Metadata = {
-  title: { absolute: "The Method · The 100-Day Build · The Expand Lab" },
+  title: { absolute: "The Method · The 90-Day Build · The Expand Lab" },
   description:
-    "Five phases. A hundred days. Exactly what happens in each — what we build, what you do, and what you're holding at the end. The Expand Lab's Product Ecosystem Method.",
+    "Five phases. Ninety days. Exactly what happens in each — what we build, what you do, and what you're holding at the end. The Expand Lab's Product Ecosystem Method.",
   alternates: { canonical: "/method" },
   openGraph: {
     ...baseOpenGraph,
-    title: "The Method · The 100-Day Build · The Expand Lab",
+    title: "The Method · The 90-Day Build · The Expand Lab",
     description:
       "The whole process, phase by phase: Discovery, Architecture, Build, Launch, Optimize.",
     url: "/method",

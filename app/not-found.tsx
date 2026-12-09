@@ -46,7 +46,7 @@ export default function NotFound() {
         We couldn&rsquo;t find that page.
       </h1>
       <p style={{ maxWidth: "46ch", lineHeight: 1.6, color: "#4a4a45", margin: 0 }}>
-        The page may have moved. Head back to the start, or see what the 100-Day Build looks like.
+        The page may have moved. Head back to the start, or see what the 90-Day Build looks like.
       </p>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 14, justifyContent: "center", marginTop: 8 }}>
         <Link

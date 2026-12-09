@@ -1,6 +1,6 @@
 /**
  * Single source of truth for the entity-level facts about The Expand Lab and
- * the 100-Day Build (AI Search Implementation Plan §1.8).
+ * the 90-Day Build (AI Search Implementation Plan §1.8).
  *
  * Anything that describes the *business* — not a specific client result — lives
  * here and is imported by the footer, JSON-LD schema, llms.txt and metadata so
@@ -17,17 +17,19 @@ export const FACTS = {
   /** Buyer-facing category phrase used in prose and titles. */
   categoryPlain: "done-for-you online course creation agency",
   /** Flagship offer. */
-  offer: "The 100-Day Build",
+  offer: "The 90-Day Build",
 
   /** Aggregate proof points. */
   generated: "$1.5M+",
   experts: "80+",
-  days: 100,
+  days: 90,
 
   /** Commercials. */
-  price: "$7,000 to $9,500",
-  priceMin: 7000,
-  priceMax: 9500,
+  price: "$9,897",
+  /** Payment plan offered on every build (decision 2026-12-09). */
+  paymentPlan: "Payment plan available",
+  priceMin: 9897,
+  priceMax: 9897,
   priceCurrency: "USD",
   retainer: "$2,000 to $3,000/month",
 
@@ -52,7 +54,7 @@ export const FACTS = {
   instagramHandle: "@theexpandlab",
 
   /** Freshness: bump when pages get a substantive refresh (AI Search plan §2.9). */
-  updated: "September 2026",
+  updated: "December 2026",
 } as const;
 
 export type Facts = typeof FACTS;

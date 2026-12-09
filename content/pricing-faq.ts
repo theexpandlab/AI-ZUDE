@@ -2,7 +2,7 @@
 export const PRICING_FAQ: { q: string; a: string }[] = [
   {
     q: "Do you offer payment plans?",
-    a: "Yes, for qualified clients. Most clients pay 50% up front and the balance at the Build phase, and we can split those further if it helps. We set the schedule during the proposal.",
+    a: "Yes. You can pay the $9,897 in full or choose the payment plan. We confirm the schedule in your proposal.",
   },
   {
     q: "Is there a discount?",
@@ -22,6 +22,6 @@ export const PRICING_FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Can I pay in installments?",
-    a: "Yes. Payment plans are available for qualified clients, and we agree the installment schedule together during the proposal.",
+    a: "Yes. A payment plan is available, and we agree the installment schedule together during the proposal.",
   },
 ];

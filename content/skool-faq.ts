@@ -2,7 +2,7 @@
 export const SKOOL_FAQ: { q: string; a: string }[] = [
   {
     q: "How much does it cost to build a Skool community and course?",
-    a: "The 100-Day Build is $7,000 to $9,500, project-based, whether you build on Skool, Kajabi or GoHighLevel. That covers strategy, curriculum, the community and classroom setup, offers, automations and launch. This is separate from Skool's own monthly platform fee. Payment plans are available for qualified clients.",
+    a: "The 90-Day Build is $9,897, project-based, whether you build on Skool, Kajabi or GoHighLevel. That covers strategy, curriculum, the community and classroom setup, offers, automations and launch. This is separate from Skool's own monthly platform fee. A payment plan is available.",
   },
   {
     q: "Can Skool sell a course?",
@@ -18,7 +18,7 @@ export const SKOOL_FAQ: { q: string; a: string }[] = [
   },
   {
     q: "How long does a Skool build take?",
-    a: "About 100 days from kickoff to live, the same as any 100-Day Build. Skool setup itself is fast; the time goes into strategy, curriculum and the launch.",
+    a: "About 90 days from kickoff to live, the same as any 90-Day Build. Skool setup itself is fast; the time goes into strategy, curriculum and the launch.",
   },
   {
     q: "What's included in a done-for-you Skool build?",

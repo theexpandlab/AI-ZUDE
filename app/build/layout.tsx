@@ -5,7 +5,7 @@ import { baseOpenGraph } from "@/content/og";
 import { HOME_FAQ } from "@/content/site-faq";
 
 /**
- * The 100-Day Product Ecosystem Build — sales page.
+ * The 90-Day Product Ecosystem Build — sales page.
  *
  * A self-contained dark "blueprints among the stars" marketing route,
  * intentionally distinct from the warm-paper Offer Blueprint app. This nested
@@ -18,16 +18,16 @@ import { HOME_FAQ } from "@/content/site-faq";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "The 100-Day Build · Done-For-You Online Course Creation for Coaches & Experts · The Expand Lab",
+    absolute: "The 90-Day Build · Done-For-You Online Course Creation for Coaches & Experts · The Expand Lab",
   },
   description:
-    "The Expand Lab designs, builds and launches your online course, cohort or membership on Kajabi, Skool or GoHighLevel in 100 days. Done for you, from offer to launch. $7,000 to $9,500. Austin, TX.",
+    "The Expand Lab designs, builds and launches your online course, cohort or membership on Kajabi, Skool or GoHighLevel in 90 days. Done for you, from offer to launch. $9,897. Austin, TX.",
   alternates: { canonical: "/" },
   openGraph: {
     ...baseOpenGraph,
-    title: "The 100-Day Build · Done-For-You Online Course Creation · The Expand Lab",
+    title: "The 90-Day Build · Done-For-You Online Course Creation · The Expand Lab",
     description:
-      "A done-for-you online course creation agency for established experts. We build the offer, curriculum, platform, funnel, and launch, in 100 days.",
+      "A done-for-you online course creation agency for established experts. We build the offer, curriculum, platform, funnel, and launch, in 90 days.",
     url: "/",
   },
   robots: { index: true, follow: true },

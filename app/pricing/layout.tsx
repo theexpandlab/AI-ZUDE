@@ -5,15 +5,15 @@ import { PRICING_FAQ } from "@/content/pricing-faq";
 import { baseOpenGraph } from "@/content/og";
 
 export const metadata: Metadata = {
-  title: { absolute: "100-Day Build Pricing: What It Costs to Have Your Course Built · The Expand Lab" },
+  title: { absolute: "90-Day Build Pricing: What It Costs to Have Your Course Built · The Expand Lab" },
   description:
-    "The 100-Day Build is $7,000 to $9,500, project-based, for the full design, build and launch of your course or program on Kajabi, Skool or GoHighLevel. Payment plans for qualified clients; retainer $2,000 to $3,000 a month after launch.",
+    "The 90-Day Build is $9,897, project-based, for the full design, build and launch of your course or program on Kajabi, Skool or GoHighLevel. Payment plan available; retainer $2,000 to $3,000 a month after launch.",
   alternates: { canonical: "/pricing" },
   openGraph: {
     ...baseOpenGraph,
-    title: "100-Day Build Pricing · The Expand Lab",
+    title: "90-Day Build Pricing · The Expand Lab",
     description:
-      "What it costs to have your online course built for you: $7,000 to $9,500, project-based, on Kajabi, Skool or GoHighLevel.",
+      "What it costs to have your online course built for you: $9,897, project-based, on Kajabi, Skool or GoHighLevel.",
     url: "/pricing",
   },
   robots: { index: true, follow: true },

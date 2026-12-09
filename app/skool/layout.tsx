@@ -8,12 +8,12 @@ import { FACTS } from "@/content/facts";
 export const metadata: Metadata = {
   title: { absolute: "Done-For-You Skool Community & Course Build · The Expand Lab" },
   description:
-    "The Expand Lab builds done-for-you Skool communities and courses for coaches, authors and experts: classroom, gamification, offers, automations and launch, in 100 days. $7,000 to $9,500.",
+    "The Expand Lab builds done-for-you Skool communities and courses for coaches, authors and experts: classroom, gamification, offers, automations and launch, in 90 days. $9,897.",
   alternates: { canonical: "/skool" },
   openGraph: {
     ...baseOpenGraph,
     title: "Done-For-You Skool Community & Course Build · The Expand Lab",
-    description: "We build your Skool community, course and launch, done for you, in 100 days.",
+    description: "We build your Skool community, course and launch, done for you, in 90 days.",
     url: "/skool",
   },
   robots: { index: true, follow: true },

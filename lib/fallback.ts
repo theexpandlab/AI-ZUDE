@@ -7,7 +7,7 @@ import { visionLabel, shapeLabel } from "./quiz-content";
  * Used when ANTHROPIC_API_KEY is absent or the model returns malformed JSON, so
  * the lead never hits a dead end. Still pulls their own words (expertise /
  * audience / transformation / shape / stage / vision) and still gives concrete
- * 100-Day Build next moves. Voice: warm, grounded, no em dashes, no hype.
+ * 90-Day Build next moves. Voice: warm, grounded, no em dashes, no hype.
  */
 
 function firstClause(text: string, max = 90): string {
@@ -120,7 +120,7 @@ export function fallbackOffers(answers: QuizAnswers, firstName: string): OfferBl
   const yourFirstMoves = [
     `Write your transformation in one sentence: "I take ${who} from [before] to [after]." If you can say it cleanly, you have an offer.`,
     `Pressure test it with 5 real people who fit ${who}. Watch which words make them lean in.`,
-    "Book a build call so we can architect the one offer worth building first, and map your 100 days.",
+    "Book a build call so we can architect the one offer worth building first, and map your 90 days.",
   ];
 
   const cores = shapeOffers(skill, who);

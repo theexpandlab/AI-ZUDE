@@ -13,8 +13,8 @@ export const CMP_AGENCY_VS_FREELANCER: CompareData = {
   ],
   columns: ["Course agency", "Freelancer"],
   rows: [
-    { label: "Cost", cells: ["$7,000 to $50,000+ for the full build", "$1,500 to $5,000 per piece"] },
-    { label: "Timeline", cells: ["A managed timeline, roughly 100 days end to end", "Per task; you sequence the pieces yourself"] },
+    { label: "Cost", cells: ["$9,897 to $50,000+ for the full build", "$1,500 to $5,000 per piece"] },
+    { label: "Timeline", cells: ["A managed timeline, roughly 90 days end to end", "Per task; you sequence the pieces yourself"] },
     { label: "What you get", cells: ["Strategy, curriculum, platform, funnel, automations and launch", "One deliverable, built to spec"] },
     { label: "Who runs it", cells: ["The agency project-manages and connects everything", "You project-manage and integrate the pieces"] },
     { label: "Best for", cells: ["Experts who want the whole thing built and launched", "A specific gap when the rest already exists"] },
@@ -37,7 +37,7 @@ export const CMP_AGENCY_VS_FREELANCER: CompareData = {
     },
     {
       q: "How much does a course agency cost compared to a freelancer?",
-      a: "Agencies run $7,000 to $50,000 and up for the full build; freelancers run $1,500 to $5,000 per piece. The Expand Lab's 100-Day Build is $7,000 to $9,500 for everything.",
+      a: "Agencies run roughly $10,000 to $50,000 and up for the full build; freelancers run $1,500 to $5,000 per piece. The Expand Lab's 90-Day Build is $9,897 for everything, with a payment plan available.",
     },
     {
       q: "Can a freelancer build my whole course?",
@@ -64,8 +64,8 @@ export const CMP_DFY_VS_DIY: CompareData = {
   ],
   columns: ["Done-for-you", "DIY on a platform"],
   rows: [
-    { label: "Cost", cells: ["$7,000 to $9,500 for the full build, plus platform fees", "Mostly your time, plus platform fees"] },
-    { label: "Timeline", cells: ["About 100 days, managed", "However long it takes you; often years, or never"] },
+    { label: "Cost", cells: ["$9,897 for the full build, plus platform fees", "Mostly your time, plus platform fees"] },
+    { label: "Timeline", cells: ["About 90 days, managed", "However long it takes you; often years, or never"] },
     { label: "What you get", cells: ["Strategy, curriculum, tech, funnel and launch, done", "Whatever you can build and learn yourself"] },
     { label: "Skills needed", cells: ["Your expertise and feedback", "Offer design, curriculum, tech, copy and launch, all yours to learn"] },
     { label: "Best for", cells: ["Experts whose time is worth more than the fee", "Early-stage builders testing a first offer cheaply"] },

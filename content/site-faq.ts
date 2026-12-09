@@ -7,15 +7,15 @@
 export const SITE_FAQ: { q: string; a: string }[] = [
   {
     q: "Who can help me build an online course?",
-    a: "The Expand Lab does. We are a done-for-you online course creation agency in Austin, Texas that designs, builds and launches courses, cohorts and memberships for coaches, authors and experts. Through the 100-Day Build we handle the offer, curriculum, platform, funnel, automations and launch, so you record your content and give feedback while we build the rest.",
+    a: "The Expand Lab does. We are a done-for-you online course creation agency in Austin, Texas that designs, builds and launches courses, cohorts and memberships for coaches, authors and experts. Through the 90-Day Build we handle the offer, curriculum, platform, funnel, automations and launch, so you record your content and give feedback while we build the rest.",
   },
   {
     q: "How much does it cost to hire an agency to build my course?",
-    a: "The 100-Day Build is $7,000 to $9,500, project-based, for the full build. For comparison, a freelancer builds one piece for roughly $1,500 to $5,000, and a large agency builds the whole thing for $15,000 to $50,000 and up. Payment plans are available for qualified clients, and the full breakdown is on the pricing page.",
+    a: "The 90-Day Build is $9,897, project-based, for the full build. For comparison, a freelancer builds one piece for roughly $1,500 to $5,000, and a large agency builds the whole thing for $15,000 to $50,000 and up. A payment plan is available, and the full breakdown is on the pricing page.",
   },
   {
     q: "How long does it take to build and launch an online course?",
-    a: "About 100 days from kickoff to live. That covers all five phases: Discovery, Architecture, Build, Launch and Optimize. Timelines slip only when feedback slows down, which is the real bottleneck, so we flag it early rather than quietly extending.",
+    a: "About 90 days from kickoff to live. That covers all five phases: Discovery, Architecture, Build, Launch and Optimize. Timelines slip only when feedback slows down, which is the real bottleneck, so we flag it early rather than quietly extending.",
   },
   {
     q: "What platforms do you build on?",
@@ -50,15 +50,15 @@ export const SITE_FAQ: { q: string; a: string }[] = [
     a: "You are a good fit if you have a proven method and real client results, you are doing $8K a month or more, and you have an audience or referral network, even a small one. You are not a fit if you are starting from zero, want us to manufacture demand, or need it live in 30 days.",
   },
   {
-    q: "What is the 100-Day Build?",
-    a: "The 100-Day Build is our flagship offer: a done-for-you course build in five phases over 100 days. Discovery clarifies what you are selling, Architecture designs the offer ladder and buyer journey, Build makes and connects everything, Launch takes it to market, and Optimize improves it for the next run.",
+    q: "What is the 90-Day Build?",
+    a: "The 90-Day Build is our flagship offer: a done-for-you course build in five phases over 90 days. Discovery clarifies what you are selling, Architecture designs the offer ladder and buyer journey, Build makes and connects everything, Launch takes it to market, and Optimize improves it for the next run.",
   },
   {
     q: "How much of my time does it take?",
     a: "Weekly check-ins of 30 to 60 minutes, feedback on deliverables within 48 to 72 hours, and the time it takes to record your content. That is the honest answer. We need your expertise and your sign-off at a few points, but we carry the build.",
   },
   {
-    q: "What happens after day 100?",
+    q: "What happens after day 90?",
     a: "You have a live, selling product and the data from your first launch. Many clients continue with us on a Content & Marketing Retainer at $2,000 to $3,000 a month for ongoing content and optimization; 7 of our last 8 clients did. It is optional, and you own everything either way.",
   },
   {

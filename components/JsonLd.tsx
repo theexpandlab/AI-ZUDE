@@ -116,7 +116,7 @@ export const SITE_GRAPH: Record<string, unknown> = {
       },
       hasOfferCatalog: {
         "@type": "OfferCatalog",
-        name: "100-Day Build components",
+        name: "90-Day Build components",
         itemListElement: [
           "Product strategy and offer design",
           "Curriculum architecture",

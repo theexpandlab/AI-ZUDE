@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 
-// Host that serves the 100-Day Build sales page at its ROOT ("/").
+// Host that serves the 90-Day Build sales page at its ROOT ("/").
 // Set SALES_PAGE_HOST in Vercel to the subdomain you connect for it
 // (e.g. build.theexpandlab.com). The Offer Blueprint tool keeps its own
 // root untouched on every other host — this rewrite is scoped to this host.

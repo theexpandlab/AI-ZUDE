@@ -63,7 +63,7 @@ const HOW_WE_WORK = [
   "Founder-led. Hannah runs Discovery and Architecture on every engagement.",
   "Built for knowledge entrepreneurs doing $8K a month or more with an audience.",
   "Platform-agnostic. We build on Kajabi, Skool or GoHighLevel based on your offer.",
-  "A 100-day timeline, from kickoff to a live, selling product.",
+  "A 90-day timeline, from kickoff to a live, selling product.",
   "A curated roster, not an anonymous agency floor.",
 ];
 
@@ -118,11 +118,11 @@ export default function AboutPage() {
               textShadow: "0 0 60px rgba(59,107,255,0.28)",
             } as React.CSSProperties}
           >
-            Hannah Andersen and the team behind the 100-Day Build.
+            Hannah Andersen and the team behind the 90-Day Build.
           </h1>
           <p style={{ ...bodyText("66ch"), fontSize: "clamp(17px,1.8vw,21px)", color: "#AEB8D6", margin: "30px 0 0" }}>
             The Expand Lab is a done-for-you online course creation agency in {FACTS.city}, founded in{" "}
-            {FACTS.founded} by {FACTS.founder}. We are a {FACTS.category}: through the 100-Day Build we
+            {FACTS.founded} by {FACTS.founder}. We are a {FACTS.category}: through the 90-Day Build we
             design, build and launch online courses, cohort programs and memberships for coaches,
             authors, consultants and experts, on Kajabi, Skool or GoHighLevel. We have built for{" "}
             {FACTS.experts} experts and generated more than {FACTS.generated} for our clients. We run

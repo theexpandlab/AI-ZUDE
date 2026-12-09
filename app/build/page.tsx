@@ -23,7 +23,7 @@ import { FACTS } from "@/content/facts";
 import { HOME_FAQ } from "@/content/site-faq";
 
 /**
- * The 100-Day Product Ecosystem Build — the one-pager / conversion page.
+ * The 90-Day Product Ecosystem Build — the one-pager / conversion page.
  *
  * Self-sufficient long-scroll page; the three deep pages (/method,
  * /whats-included, /results) are the "read more" destinations linked from the
@@ -43,7 +43,7 @@ const STAT_CELLS = [
   { figure: "$1.5M+", label: "Generated for clients", blue: true },
   { figure: "80+", label: "Experts & CEOs built for" },
   { figure: "90%", label: "Make their investment back, then run $5K–$20K/mo" },
-  { figure: "100", label: "Days from kickoff to live" },
+  { figure: "90", label: "Days from kickoff to live" },
 ];
 
 const STUCK = [
@@ -88,9 +88,9 @@ const PHASES: Phase[] = [
   {
     n: "PHASE 01",
     name: "Discovery",
-    days: "Days 1–20",
+    days: "Days 1–15",
     left: "0%",
-    width: "18.3%",
+    width: "15.5%",
     gradient: "linear-gradient(90deg,#3B6BFF,#5B84FF)",
     glow: "0 0 22px -4px rgba(59,107,255,0.8)",
     minWidth: 48,
@@ -101,9 +101,9 @@ const PHASES: Phase[] = [
   {
     n: "PHASE 02",
     name: "Architecture",
-    days: "Days 15–40",
-    left: "13.5%",
-    width: "24%",
+    days: "Days 12–35",
+    left: "12.4%",
+    width: "23.7%",
     gradient: "linear-gradient(90deg,#2E5AE0,#6C8FFF)",
     glow: "0 0 22px -4px rgba(59,107,255,0.7)",
     minWidth: 48,
@@ -114,9 +114,9 @@ const PHASES: Phase[] = [
   {
     n: "PHASE 03",
     name: "Build",
-    days: "Days 35–75",
-    left: "32.7%",
-    width: "38.5%",
+    days: "Days 30–65",
+    left: "30.9%",
+    width: "36.1%",
     gradient: "linear-gradient(90deg,#3B6BFF,#5B84FF)",
     glow: "0 0 26px -4px rgba(59,107,255,0.85)",
     minWidth: 48,
@@ -127,9 +127,9 @@ const PHASES: Phase[] = [
   {
     n: "PHASE 04",
     name: "Launch",
-    days: "Days 70–90",
-    left: "66.3%",
-    width: "19.2%",
+    days: "Days 60–80",
+    left: "61.9%",
+    width: "20.6%",
     gradient: "linear-gradient(90deg,#2E5AE0,#6C8FFF)",
     glow: "0 0 22px -4px rgba(59,107,255,0.7)",
     minWidth: 48,
@@ -140,8 +140,8 @@ const PHASES: Phase[] = [
   {
     n: "PHASE 05",
     name: "Optimize",
-    days: "Days 90–100+",
-    left: "85.6%",
+    days: "Days 80–90+",
+    left: "82.5%",
     right: "0",
     gradient: "linear-gradient(90deg,#E8A87C,#F2C39C)",
     glow: "0 0 22px -4px rgba(232,168,124,0.7)",
@@ -154,11 +154,12 @@ const PHASES: Phase[] = [
 
 const AXIS_TICKS = [
   { label: "Day 1", left: "0%" },
-  { label: "20", left: "18.3%" },
-  { label: "40", left: "37.5%" },
-  { label: "60", left: "56.7%" },
-  { label: "80", left: "76%" },
-  { label: "100+", right: "0" },
+  { label: "15", left: "15.5%" },
+  { label: "30", left: "30.9%" },
+  { label: "45", left: "46.4%" },
+  { label: "60", left: "61.9%" },
+  { label: "75", left: "77.3%" },
+  { label: "90+", right: "0" },
 ];
 
 const INCLUDED = [
@@ -276,7 +277,7 @@ const RESULTS: Result[] = [
     body: "Four-tier offer ladder, converting offer pages, and the automation backbone connecting enrollment, onboarding, and post-purchase upsells. 129 purchases across eight offers. 6x ROI before the event even ran.",
   },
   {
-    metric: "A full ecosystem in 100 days",
+    metric: "A full ecosystem in 90 days",
     metricSize: "clamp(26px,3vw,42px)",
     descriptor: "Investment educator",
     body: "Real expertise, real frameworks, and a perfectionism problem keeping all of it stuck. We mapped the whole ecosystem — free community as the front door, a $750 signature course in the middle, a $2K+ mastermind at the top — and built the curriculum, content strategy, and tech for all three.",
@@ -341,7 +342,7 @@ export default function BuildOnePager() {
                   color: "#8EA6FF",
                 }}
               >
-                The 100-Day Build
+                The 90-Day Build
               </span>
             </div>
             <h1
@@ -371,7 +372,7 @@ export default function BuildOnePager() {
               }}
             >
               We build the whole thing for you — the offer, the pricing, the course or program
-              itself, the funnel, the tech, and the launch. A hundred days. You show up, give
+              itself, the funnel, the tech, and the launch. Ninety days. You show up, give
               feedback, and record your content. We do the rest.
             </p>
             <p
@@ -386,7 +387,7 @@ export default function BuildOnePager() {
             >
               The Expand Lab is a done-for-you online course creation agency in {FACTS.city}. We design,
               build and launch online courses, cohorts and memberships on Kajabi, Skool or GoHighLevel in
-              100 days.
+              90 days.
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 18, marginTop: 44 }}>
               <PrimaryCTA>Book a 30-minute strategy call</PrimaryCTA>
@@ -609,7 +610,7 @@ export default function BuildOnePager() {
         <div style={wrap}>
           <Eyebrow>The Product Ecosystem Method</Eyebrow>
           <h2 style={{ ...h2Style, margin: "0 0 14px", maxWidth: "22ch" }}>
-            Five phases. A hundred days. Here’s what actually happens.
+            Five phases. Ninety days. Here’s what actually happens.
           </h2>
           <p
             style={{
@@ -853,7 +854,7 @@ export default function BuildOnePager() {
               maxWidth: "70ch",
             }}
           >
-            Throughout: weekly calls, a dedicated project manager, and 48-hour turnaround on anything
+            Throughout: scheduled check-in calls at each phase, a dedicated project manager, and 48-hour turnaround on anything
             you send us.
           </p>
         </div>
@@ -1180,7 +1181,7 @@ export default function BuildOnePager() {
                 color: "#F3F6FF",
               } as React.CSSProperties}
             >
-              Everything ships by day 100. Or we keep working — free — until it does.
+              Everything ships by day 90. Or we keep working — free — until it does.
             </h2>
             <p
               style={{
@@ -1192,7 +1193,7 @@ export default function BuildOnePager() {
                 maxWidth: "60ch",
               }}
             >
-              Every deliverable specified in your proposal is live by day 100, or we keep building at
+              Every deliverable specified in your proposal is live by day 90, or we keep building at
               no additional cost until it’s done. The scope is in writing before we start, so there’s
               no guessing what “finished” means.
             </p>

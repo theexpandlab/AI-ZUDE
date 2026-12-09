@@ -8,13 +8,13 @@ import { FACTS } from "@/content/facts";
 export const metadata: Metadata = {
   title: { absolute: "Done-For-You GoHighLevel Course & Membership Build · The Expand Lab" },
   description:
-    "The Expand Lab builds done-for-you courses and memberships inside GoHighLevel for coaches and experts: memberships, funnels, pipelines, email and SMS automations, and launch, in 100 days. $7,000 to $9,500.",
+    "The Expand Lab builds done-for-you courses and memberships inside GoHighLevel for coaches and experts: memberships, funnels, pipelines, email and SMS automations, and launch, in 90 days. $9,897.",
   alternates: { canonical: "/gohighlevel" },
   openGraph: {
     ...baseOpenGraph,
     title: "Done-For-You GoHighLevel Course Build · The Expand Lab",
     description:
-      "We build your course and membership inside GoHighLevel, done for you, in 100 days.",
+      "We build your course and membership inside GoHighLevel, done for you, in 90 days.",
     url: "/gohighlevel",
   },
   robots: { index: true, follow: true },

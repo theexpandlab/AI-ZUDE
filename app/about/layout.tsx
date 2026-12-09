@@ -7,13 +7,13 @@ import { FACTS } from "@/content/facts";
 export const metadata: Metadata = {
   title: { absolute: "About Hannah Andersen & The Expand Lab · Austin, TX" },
   description:
-    "The Expand Lab is a done-for-you online course creation agency in Austin, Texas, founded in 2022 by Hannah Andersen. Meet the founder and the team behind the 100-Day Build.",
+    "The Expand Lab is a done-for-you online course creation agency in Austin, Texas, founded in 2022 by Hannah Andersen. Meet the founder and the team behind the 90-Day Build.",
   alternates: { canonical: "/about" },
   openGraph: {
     ...baseOpenGraph,
     title: "About Hannah Andersen & The Expand Lab",
     description:
-      "The founder and team behind the 100-Day Build, a done-for-you online course creation agency in Austin, Texas.",
+      "The founder and team behind the 90-Day Build, a done-for-you online course creation agency in Austin, Texas.",
     url: "/about",
   },
   robots: { index: true, follow: true },

@@ -121,7 +121,7 @@ export default function CallBookedPage() {
             <div style={{ marginTop: "clamp(48px,6vw,72px)" }}>
               <BlockHeading>Before we talk</BlockHeading>
               <p style={{ ...bodyText("60ch"), marginBottom: 22 }}>
-                Watch this short video first. It covers how the 100-Day Build works, so we can
+                Watch this short video first. It covers how the 90-Day Build works, so we can
                 skip the basics and spend our 30 minutes on your build.
               </p>
               {PRE_CALL_VIDEO_EMBED_URL ? (
@@ -176,7 +176,7 @@ export default function CallBookedPage() {
             Need to reschedule? Use the link in your confirmation email.
           </p>
           <GhostLink href={ROUTES.home} mt="20px">
-            Back to the 100-Day Build
+            Back to the 90-Day Build
           </GhostLink>
         </div>
       </section>

@@ -117,7 +117,7 @@ const NOT_INCLUDED = [
 const INVESTMENT_POINTS = [
   "Project-based, never hourly — cost ties to outcomes, not clocked time",
   "Typically 50% upfront",
-  "Payment plans available for qualified clients",
+  "Payment plan available",
   "We don’t discount. We add bonuses.",
 ];
 
@@ -309,7 +309,7 @@ export default function WhatsIncludedPage() {
                 textShadow: "0 0 34px rgba(59,107,255,0.5)",
               }}
             >
-              $7,000–$9,500
+              $9,897
             </div>
             <div style={{ fontFamily: MONO, fontSize: 12, letterSpacing: "0.06em", color: "#AEB8D6", marginTop: 12 }}>
               Full build, project-based
@@ -324,7 +324,7 @@ export default function WhatsIncludedPage() {
             </ul>
             <div style={{ marginTop: 24, paddingTop: 20, borderTop: "1px solid rgba(124,150,232,0.24)" }}>
               <span style={{ fontFamily: MONO, fontSize: 11.5, letterSpacing: "0.04em", color: "#9DB0FF" }}>
-                Guarantee: everything specified in your proposal ships by day 100, or we keep working
+                Guarantee: everything specified in your proposal ships by day 90, or we keep working
                 at no additional cost until it does.
               </span>
             </div>

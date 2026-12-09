@@ -50,8 +50,8 @@ const NOT_INCLUDED = [
 
 const PAYMENT_TERMS = [
   "Project-based, never hourly. The cost ties to outcomes, not clocked time.",
-  "Typically 50% up front, with the balance due at the Build phase.",
-  "Payment plans available for qualified clients.",
+  "Pay in full up front, or choose the payment plan.",
+  "Payment plan available.",
   "We don’t discount. We add bonuses.",
 ];
 
@@ -131,7 +131,7 @@ export default function PricingPage() {
               textShadow: "0 0 60px rgba(59,107,255,0.28)",
             } as React.CSSProperties}
           >
-            What the 100-Day Build costs.
+            What the 90-Day Build costs.
           </h1>
           <p
             style={{
@@ -143,9 +143,9 @@ export default function PricingPage() {
               margin: "30px 0 0",
             }}
           >
-            The 100-Day Build is {FACTS.price}, project-based, for the full design, build and launch of
+            The 90-Day Build is {FACTS.price}, project-based, for the full design, build and launch of
             your course or program on Kajabi, Skool or GoHighLevel. Most clients pay 50% up front and
-            the balance at the Build phase. Payment plans are available for qualified clients. The
+            the balance at the Build phase. A payment plan is available. The
             Content &amp; Marketing Retainer after launch is {FACTS.retainer}.
           </p>
 
@@ -228,7 +228,7 @@ export default function PricingPage() {
       >
         <div style={{ ...wrap, display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))", gap: "clamp(28px,4vw,56px)" }}>
           <div>
-            <SectionHeading>What moves the price within the range</SectionHeading>
+            <SectionHeading>What gets scoped in your proposal</SectionHeading>
             <List items={MOVES_PRICE} />
           </div>
           <div>
@@ -259,7 +259,7 @@ export default function PricingPage() {
               The guarantee
             </Eyebrow>
             <p style={{ fontFamily: SERIF, fontSize: "clamp(18px,2vw,23px)", lineHeight: 1.5, color: "#F3F6FF", margin: 0 }}>
-              Everything specified in your proposal ships by day 100, or we keep working at no
+              Everything specified in your proposal ships by day 90, or we keep working at no
               additional cost until it does.
             </p>
             <p style={{ ...bodyText("none"), marginTop: 16 }}>
@@ -292,7 +292,7 @@ export default function PricingPage() {
             for years because packaging a product is a different skill from knowing your material.
           </p>
           <p style={bodyText("68ch")}>
-            The 100-Day Build sits in between: the full build, done for you, by a team that runs
+            The 90-Day Build sits in between: the full build, done for you, by a team that runs
             strategy first so the thing actually sells once it exists.
           </p>
           <p style={{ ...bodyText("68ch"), marginTop: 18 }}>

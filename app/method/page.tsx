@@ -37,27 +37,28 @@ type MethodPhase = {
 };
 
 const OVERVIEW = [
-  { label: "01 Discovery", left: "0%", width: "18.3%", gradient: "linear-gradient(90deg,#3B6BFF,#5B84FF)", glow: "0 0 18px -4px rgba(59,107,255,0.8)", apricot: false },
-  { label: "02 Architecture", left: "13.5%", width: "24%", gradient: "linear-gradient(90deg,#2E5AE0,#6C8FFF)", glow: "0 0 18px -4px rgba(59,107,255,0.7)", apricot: false },
-  { label: "03 Build", left: "32.7%", width: "38.5%", gradient: "linear-gradient(90deg,#3B6BFF,#5B84FF)", glow: "0 0 20px -4px rgba(59,107,255,0.85)", apricot: false },
-  { label: "04 Launch", left: "66.3%", width: "19.2%", gradient: "linear-gradient(90deg,#2E5AE0,#6C8FFF)", glow: "0 0 18px -4px rgba(59,107,255,0.7)", apricot: false },
-  { label: "05 Optimize", left: "85.6%", right: "0", gradient: "linear-gradient(90deg,#E8A87C,#F2C39C)", glow: "0 0 18px -4px rgba(232,168,124,0.7)", apricot: true },
+  { label: "01 Discovery", left: "0%", width: "15.5%", gradient: "linear-gradient(90deg,#3B6BFF,#5B84FF)", glow: "0 0 18px -4px rgba(59,107,255,0.8)", apricot: false },
+  { label: "02 Architecture", left: "12.4%", width: "23.7%", gradient: "linear-gradient(90deg,#2E5AE0,#6C8FFF)", glow: "0 0 18px -4px rgba(59,107,255,0.7)", apricot: false },
+  { label: "03 Build", left: "30.9%", width: "36.1%", gradient: "linear-gradient(90deg,#3B6BFF,#5B84FF)", glow: "0 0 20px -4px rgba(59,107,255,0.85)", apricot: false },
+  { label: "04 Launch", left: "61.9%", width: "20.6%", gradient: "linear-gradient(90deg,#2E5AE0,#6C8FFF)", glow: "0 0 18px -4px rgba(59,107,255,0.7)", apricot: false },
+  { label: "05 Optimize", left: "82.5%", right: "0", gradient: "linear-gradient(90deg,#E8A87C,#F2C39C)", glow: "0 0 18px -4px rgba(232,168,124,0.7)", apricot: true },
 ];
 
 const AXIS_TICKS = [
   { label: "Day 1", left: "0%" },
-  { label: "20", left: "18.3%" },
-  { label: "40", left: "37.5%" },
-  { label: "60", left: "56.7%" },
-  { label: "80", left: "76%" },
-  { label: "100+", right: "0" },
+  { label: "15", left: "15.5%" },
+  { label: "30", left: "30.9%" },
+  { label: "45", left: "46.4%" },
+  { label: "60", left: "61.9%" },
+  { label: "75", left: "77.3%" },
+  { label: "90+", right: "0" },
 ];
 
 const PHASES: MethodPhase[] = [
   {
     n: "PHASE 01",
     name: "Discovery",
-    days: "Days 1–20",
+    days: "Days 1–15",
     purpose: "Figuring out what you’re actually selling. Not what you do — what someone will pay for.",
     weDo: [
       "Deep-dive into your existing IP — frameworks, worksheets, methodologies",
@@ -82,7 +83,7 @@ const PHASES: MethodPhase[] = [
   {
     n: "PHASE 02",
     name: "Architecture",
-    days: "Days 15–40",
+    days: "Days 12–35",
     purpose: "Who’s buying, what they’ll pay, and the path from “never heard of you” to “bought.”",
     weDo: [
       "Transformation promise and outcome definition",
@@ -110,7 +111,7 @@ const PHASES: MethodPhase[] = [
   {
     n: "PHASE 03",
     name: "Build",
-    days: "Days 35–75",
+    days: "Days 30–65",
     purpose: "The thing actually gets made — connected and tested end to end, so nothing leaks.",
     weDo: [
       "Curriculum architecture — modules, lessons, pacing, sequencing",
@@ -134,7 +135,7 @@ const PHASES: MethodPhase[] = [
   {
     n: "PHASE 04",
     name: "Launch",
-    days: "Days 70–90",
+    days: "Days 60–80",
     purpose: "We take it to market — with you, warmest people first.",
     weDo: [
       "Launch plan built around your real enrollment window",
@@ -151,7 +152,7 @@ const PHASES: MethodPhase[] = [
   {
     n: "PHASE 05",
     name: "Optimize",
-    days: "Days 90–100+",
+    days: "Days 80–90+",
     purpose: "We look at what actually happened — and fix it. Your second launch should always beat your first.",
     weDo: [
       "Performance analysis across funnel, product, and messaging",
@@ -357,7 +358,7 @@ export default function MethodPage() {
               textShadow: "0 0 60px rgba(59,107,255,0.28)",
             } as React.CSSProperties}
           >
-            Five phases. A hundred days. Here’s exactly what happens.
+            Five phases. Ninety days. Here’s exactly what happens.
           </h1>
           <p
             style={{

@@ -26,7 +26,7 @@ const GLANCE = [
   { figure: "$1.5M+", label: "Generated for clients", blue: true },
   { figure: "80+", label: "Experts & CEOs built for" },
   { figure: "7 of 8", label: "Recent clients continued into ongoing work" },
-  { figure: "100", label: "Days from kickoff to live" },
+  { figure: "90", label: "Days from kickoff to live" },
 ];
 
 type CaseStudy = {
@@ -98,7 +98,7 @@ const CASES: CaseStudy[] = [
   },
   {
     descriptor: "Investment educator",
-    metric: "A full ecosystem in 100 days",
+    metric: "A full ecosystem in 90 days",
     metricSize: "clamp(28px,3.6vw,48px)",
     metricLh: 1.02,
     pill: "Three tiers, built from zero",

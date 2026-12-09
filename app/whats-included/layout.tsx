@@ -4,15 +4,15 @@ import { JsonLd, breadcrumb } from "@/components/JsonLd";
 import { baseOpenGraph } from "@/content/og";
 
 export const metadata: Metadata = {
-  title: { absolute: "What's Included · The 100-Day Build · The Expand Lab" },
+  title: { absolute: "What's Included · The 90-Day Build · The Expand Lab" },
   description:
-    "Six components, all handled by us: product strategy, curriculum architecture, platform build, funnel & copy, automation, and launch & optimization. $7,000–$9,500, project-based.",
+    "Six components, all handled by us: product strategy, curriculum architecture, platform build, funnel & copy, automation, and launch & optimization. $9,897, project-based.",
   alternates: { canonical: "/whats-included" },
   openGraph: {
     ...baseOpenGraph,
-    title: "What's Included · The 100-Day Build · The Expand Lab",
+    title: "What's Included · The 90-Day Build · The Expand Lab",
     description:
-      "Everything in one scope — the six deliverables of the 100-Day Product Ecosystem Build, and the investment.",
+      "Everything in one scope — the six deliverables of the 90-Day Product Ecosystem Build, and the investment.",
     url: "/whats-included",
   },
   robots: { index: true, follow: true },
