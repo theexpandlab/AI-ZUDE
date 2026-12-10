@@ -196,6 +196,39 @@ export const GUIDES: Guide[] = [
     ],
     crossLinks: [{ href: "/compare/kajabi-vs-skool-vs-gohighlevel", label: "Kajabi vs Skool vs GoHighLevel →" }, ...LINKS.slice(0, 2)],
   },
+  {
+    slug: "cost-to-hire-someone-to-build-an-online-course",
+    title: "How Much Does It Cost to Hire Someone to Build an Online Course? · The Expand Lab",
+    description:
+      "What it costs in 2026 to hire a freelancer, a done-for-you course agency or a production studio to build your online course, and what each price includes.",
+    crumb: "Cost to hire a course builder",
+    eyebrow: "Guide",
+    h1: "How much does it cost to hire someone to build an online course?",
+    intro: [
+      "In 2026, hiring someone to build an online course costs roughly $500 to $5,000 with a freelancer who sets up your platform, $5,000 to $25,000 with a done-for-you course agency that also builds the offer and runs the launch, and $15,000 to $50,000 or more with a production studio. The price depends less on the number of videos and more on how much of the strategy, selling and launch you hand off.",
+      "Here is what you get at each level, so you can compare quotes on the same terms.",
+    ],
+    columns: ["Freelancer (platform setup)", "Done-for-you course agency", "Production studio or enterprise"],
+    rows: [
+      { label: "Typical price", cells: ["$500 to $5,000", "$5,000 to $25,000", "$15,000 to $50,000+"] },
+      { label: "What you get", cells: ["Course uploaded, pages and checkout set up on Kajabi, Skool or similar", "Offer and pricing, curriculum, platform build, sales page, emails and the launch", "Studio filming, custom graphics, instructional design, often paid ads"] },
+      { label: "Who decides what the course is", cells: ["You", "Shared: the agency leads, you approve", "Shared, with an instructional designer"] },
+      { label: "Who gets buyers", cells: ["You", "The agency builds and runs the launch with you", "Usually a separate marketing budget"] },
+      { label: "Time to launch", cells: ["2 to 6 weeks once your content is ready", "60 to 100 days", "3 to 6 months"] },
+      { label: "Best for", cells: ["Experts who already know the offer and have an audience", "Busy experts who want the whole thing built and launched", "Companies with large training budgets"] },
+    ],
+    choices: [
+      { title: "Hire a freelancer if", body: "You already know exactly what you are selling, your content is recorded, and you only need it set up and looking right on the platform." },
+      { title: "Hire a done-for-you agency if", body: "You have the expertise but not the time to turn it into an offer, build it and sell it, and you want one team accountable from outline to launch." },
+    ],
+    faq: [
+      { q: "Why do quotes for the same course vary so much?", a: "Most quotes price different jobs. A $500 quote is usually platform setup only. A $10,000 quote usually includes the offer, curriculum, sales page, emails and the launch. Ask each provider to list what is included and who is responsible for getting the first buyers." },
+      { q: "What should a course build quote include?", a: "The offer and price, the curriculum outline, the platform build, the sales page and checkout, the email sequences, video editing or upload, and a launch plan. Also check who owns the content, the list and the accounts afterward." },
+      { q: "Is a revenue share cheaper than a flat fee?", a: "It costs less upfront and more if the course sells well. A flat fee keeps all future revenue with you. A revenue share makes sense when the agency also funds the ads and carries the risk." },
+      { q: "What does the Expand Lab charge?", a: "The 90-Day Build is $9,897, with a payment plan available. It covers the offer, curriculum, platform build on Kajabi, Skool or GoHighLevel, sales page, emails and the launch, and you own everything we build." },
+    ],
+    crossLinks: [{ href: "/compare/course-agency-vs-freelancer", label: "Course agency vs freelancer →" }, ...LINKS],
+  },
 ];
 
 export const GUIDE_BY_SLUG = Object.fromEntries(GUIDES.map((g) => [g.slug, g])) as Record<string, Guide>;

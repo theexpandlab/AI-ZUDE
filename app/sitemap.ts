@@ -29,6 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/guides/fix-course-student-drop-off",
     "/guides/therapist-ce-course",
     "/guides/course-vs-cohort-vs-membership",
+    "/guides/cost-to-hire-someone-to-build-an-online-course",
   ];
   const lastModified = new Date();
   return routes.map((r) => ({
