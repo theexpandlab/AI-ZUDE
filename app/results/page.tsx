@@ -53,7 +53,7 @@ const CASES: CaseStudy[] = [
       "A year of DIY’ing their summer camp launch. Fragmented tools that didn’t talk to each other, a landing page that didn’t reflect the caliber of their work, and a small team carrying all of it — heading into a second round with the same dread.",
     built:
       "A rebuilt ecosystem from the ground up: converting landing pages, automated waiver and enrollment flows, parent communication sequences, and a fully mapped buildout so nothing slipped.",
-    outcome: "Launch-ready 11 days ahead of their opening date, and a $150K launch.",
+    outcome: "Launch-ready 11 days ahead of their opening date: $60K in the first 60 days and a $150K launch within 6 months.",
     quote: "It has more than paid for itself, and we haven’t even launched yet.",
   },
   {

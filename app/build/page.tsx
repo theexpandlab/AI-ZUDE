@@ -255,7 +255,7 @@ const RESULTS: Result[] = [
     metric: "$150K launch",
     metricSize: "clamp(30px,3.4vw,46px)",
     descriptor: "Youth mentorship organization",
-    body: "A year of DIY’ing their summer camp launch: fragmented tools, a page that didn’t match the caliber of their work, and a team doing all of it themselves. We rebuilt the whole thing — landing pages, automated waivers and enrollment, parent communication sequences, the full mapped buildout. We had them ready eleven days early, and the launch did $150K.",
+    body: "A year of DIY’ing their summer camp launch: fragmented tools, a page that didn’t match the caliber of their work, and a team doing all of it themselves. We rebuilt the whole thing — landing pages, automated waivers and enrollment, parent communication sequences, the full mapped buildout. We had them ready eleven days early. They made $60K in the first 60 days, and the launch reached $150K within 6 months.",
     quote: "It has more than paid for itself, and we haven’t even launched yet.",
   },
   {

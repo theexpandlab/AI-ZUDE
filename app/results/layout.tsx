@@ -6,7 +6,7 @@ import { baseOpenGraph } from "@/content/og";
 export const metadata: Metadata = {
   title: { absolute: "Results · The 90-Day Build · The Expand Lab" },
   description:
-    "What we've actually built: a $150K launch, $30K → $86K on the same offer, six figures a year on repeat, $54,850 in 90 days, and full ecosystems built from zero. The numbers are real.",
+    "What we've actually built: $60K in 60 days and a $150K launch, $30K → $86K on the same offer, six figures a year on repeat, $54,850 in 90 days, and full ecosystems built from zero. The numbers are real.",
   alternates: { canonical: "/results" },
   openGraph: {
     ...baseOpenGraph,
