@@ -53,8 +53,21 @@ const CASES: CaseStudy[] = [
       "A year of DIY’ing their summer camp launch. Fragmented tools that didn’t talk to each other, a landing page that didn’t reflect the caliber of their work, and a small team carrying all of it — heading into a second round with the same dread.",
     built:
       "A rebuilt ecosystem from the ground up: converting landing pages, automated waiver and enrollment flows, parent communication sequences, and a fully mapped buildout so nothing slipped.",
-    outcome: "Launch-ready 11 days ahead of their opening date: $60K in the first 60 days and a $150K launch within 6 months.",
+    outcome: "Launch-ready 11 days ahead of their opening date: $60K in the first 60 days and a $150K launch within 6 months. A year later, their Black Friday camp sale sold 41 tickets vs. 18 the year before (+128%), and the program made $29,223 in about five weeks.",
     quote: "It has more than paid for itself, and we haven’t even launched yet.",
+  },
+  {
+    descriptor: "Massage therapy educator",
+    metric: "+139% revenue in month one",
+    metricSize: "clamp(28px,3.6vw,48px)",
+    metricLh: 1.02,
+    pill: "13 pages · 6 checkouts · 3 automations",
+    challenge:
+      "One main offer, a webinar she was tired of hosting, class registrations living in her inbox and payments coming in by Venmo.",
+    built:
+      "In one month: a continuing education class funnel, a summit registration system, paid 1:1 session booking, and a mentorship funnel with a free business checkup and a 10-day email sequence that replaced the webinar. Next came an on-demand library of five recorded classes.",
+    outcome:
+      "Revenue up 139% on the period before. Five of the six students in her first new class were brand new to her, and her summit passed 50 sign-ups.",
   },
   {
     descriptor: "Personal development coach",
@@ -113,6 +126,8 @@ const CASES: CaseStudy[] = [
 ];
 
 const MORE = [
+  { metric: "+128% Black Friday sales", body: "41 camp tickets vs. 18 the year before, at the same price" },
+  { metric: "157 AI citations", body: "a client named in Copilot and Bing answers 157 times in one month" },
   { metric: "6.5% conversion", body: "on a cold list of 1,315 at a $799 price point" },
   { metric: "$30K in 90 days", body: "new revenue in a client’s first 90 days — full investment returned" },
   { metric: "$40K in 4 weeks", body: "launch across 80+ offers sold" },
