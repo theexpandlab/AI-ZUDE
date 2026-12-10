@@ -51,11 +51,15 @@ export const SITE_GRAPH: Record<string, unknown> = {
       founder: { "@id": HANNAH_ID },
       address: {
         "@type": "PostalAddress",
+        streetAddress: FACTS.streetAddress,
+        postalCode: FACTS.postalCode,
         addressLocality: FACTS.addressLocality,
         addressRegion: FACTS.addressRegion,
         addressCountry: FACTS.addressCountry,
       },
       areaServed: "US",
+      slogan: "Your course, built and launched in 90 days.",
+      priceRange: FACTS.price,
       knowsAbout: [
         "online course creation",
         "course launch strategy",

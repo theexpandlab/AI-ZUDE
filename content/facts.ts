@@ -37,6 +37,8 @@ export const FACTS = {
   founded: 2022,
   founder: "Hannah Andersen",
   city: "Austin, Texas",
+  streetAddress: "1000 E 5th St",
+  postalCode: "78702",
   addressLocality: "Austin",
   addressRegion: "TX",
   addressCountry: "US",
